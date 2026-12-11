@@ -1,0 +1,81 @@
+.contact-hero { height: 715px; }
+.contact-hero::before { background-position: calc(50% - 688.5px) top; }
+.contact-hero .grid-squares span:nth-child(6) { left: 17.9167%; top: 673px; }
+.contact-hero-marks { position: absolute; left: 99px; top: 185px; }
+.contact-hero-marks img { position: absolute; max-width: none; }
+.contact-hero-marks img:last-child { left: 1.73px; top: 1.96px; }
+.contact-portrait { position: absolute; left: 94px; top: 168px; width: 336px; height: 515px; overflow: hidden; }
+.contact-portrait img { position: absolute; width: 119.19%; height: 116.55%; max-width: none; left: -12.6%; top: -7.45%; }
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .contact-portrait { animation: contact-avatar-enter 1.2s cubic-bezier(0.16, 1, 0.3, 1) both; }
+  html:has(.site-loader) .contact-portrait { animation-play-state: paused; }
+}
+@keyframes contact-avatar-enter {
+  from { translate: calc(-50vw - 100%) 0; opacity: 0; }
+  to { translate: 0 0; opacity: 1; }
+}
+.contact-copy { position: absolute; left: 460px; top: 227px; width: 866px; }
+.contact-eyebrow { display: flex; align-items: center; gap: 12px; font-size: 22px; line-height: 30px; letter-spacing: 6.6px; color: #404040; }
+.contact-copy h1 { position: relative; width: 835px; margin-top: 22px; font-family: var(--font-cal), sans-serif; font-size: 72px; line-height: 94px; font-weight: 400; white-space: nowrap; }
+.contact-copy h1 > span:not(.text-word) { color: var(--blue); }
+.contact-title-mark { position: absolute; left: 824px; top: -23px; max-width: none; }
+.contact-description { width: 861px; margin: 10px 0 0 3px; font-family: var(--font-khula), sans-serif; font-weight: 600; font-size: 26px; line-height: 40px; color: #818181; }
+.contact-booking, .contact-form-section { width: min(1240px, calc(100% - 200px)); margin-inline: auto; }
+.contact-booking { position: relative; margin-top: 56px; }
+.contact-section-label { margin: 0; font-size: 22px; line-height: 30px; letter-spacing: 3.52px; font-weight: 400; color: #404040; }
+.contact-booking .booking-widget { margin-top: 22px; }
+.contact-booking .booking-preview-note { position: absolute; top: 100%; left: 0; width: 100%; }
+.contact-divider { width: min(1300px, calc(100% - 140px)); margin: 52px auto 0; }
+.contact-form-section { margin-top: 52px; }
+.contact-fields { display: grid; gap: 24px; margin-top: 22px; }
+.contact-field { display: flex; flex-direction: column; gap: 10px; }
+.contact-field label { font-family: var(--font-khula), sans-serif; font-size: 26px; line-height: 42px; font-weight: 600; color: var(--text); }
+.contact-field input, .contact-field textarea { width: 100%; min-width: 0; height: 76px; padding: 16px 20px; border: 1px solid #cdcdcd; border-radius: 5px; background: white; color: var(--text); font: inherit; font-size: 20px; }
+.contact-field textarea { height: 180px; resize: vertical; }
+.contact-field input:focus-visible, .contact-field textarea:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.contact-send { display: block; width: 100%; height: 63px; margin-top: 30px; padding: 14px; border: 0; border-radius: 6px; background: var(--orange); color: white; font-family: var(--font-contact-send), serif; font-size: 24px; line-height: 35px; font-weight: 700; }
+.contact-send:hover { background: #e97500; }
+.contact-form-status { margin-top: 16px; font-size: 16px; line-height: 26px; }
+.contact-form-status a { color: var(--blue); text-decoration: underline; }
+.contact-page .social-strip { margin-top: 80px; }
+@media (min-width: 1440px) {
+  .contact-booking .booking-widget { height: 547px; grid-template-columns: 280px 632px 280px; }
+  .contact-booking .booking-brand img { width: 65px; height: 32px; }
+  .contact-booking .booking-brand p { margin-top: 4px; }
+  .contact-booking .booking-line { margin-top: 19px; }
+  .contact-booking .booking-intro { padding-right: 5px; }
+  .contact-booking .calendar { padding: 13px 13px 40px; }
+  .contact-booking .booking-times { padding-right: 11px; }
+}
+@media (min-width: 768px) and (max-width: 1439px) {
+  .contact-hero { height: 660px; }
+  .contact-portrait { left: 40px; top: 160px; width: clamp(220px, 26vw, 300px); height: auto; aspect-ratio: 336 / 515; }
+  .contact-copy { left: 37%; top: 200px; width: calc(63% - 40px); }
+  .contact-copy h1 { width: 100%; font-size: clamp(38px, 4.5vw, 64px); line-height: 1.2; white-space: normal; }
+  .contact-title-mark { left: auto; right: 0; top: -25px; }
+  .contact-description { width: 100%; margin-left: 0; font-size: 22px; line-height: 34px; }
+  .contact-booking, .contact-form-section { width: calc(100% - 80px); }
+}
+@media (max-width: 767px) {
+  .contact-hero { display: flex; flex-direction: column; height: auto; padding: 145px 24px 36px; }
+  .contact-copy { position: relative; left: auto; top: auto; order: 1; width: 100%; }
+  .contact-eyebrow { font-size: 16px; line-height: 24px; letter-spacing: 4px; gap: 8px; }
+  .contact-copy h1 { width: 100%; margin-top: 16px; font-size: clamp(32px, 9vw, 46px); line-height: 1.12; white-space: normal; }
+  .contact-title-mark { left: auto; right: 0; top: -25px; }
+  .contact-description { width: 100%; margin: 14px 0 0; font-size: 20px; line-height: 30px; }
+  .contact-portrait { position: relative; left: auto; top: auto; order: 2; width: 220px; height: auto; aspect-ratio: 336 / 515; margin: 24px auto 0; }
+  .contact-hero-marks { display: none; }
+  .contact-hero .grid-squares span:nth-child(n + 3) { display: none; }
+  .contact-booking, .contact-form-section { width: calc(100% - 48px); }
+  .contact-booking { margin-top: 40px; }
+  .contact-section-label { font-size: 18px; line-height: 27px; letter-spacing: 2.88px; }
+  .contact-booking .booking-preview-note { position: static; width: auto; margin: 12px auto 0; }
+  .contact-divider { width: calc(100% - 38px); margin-top: 40px; }
+  .contact-form-section { margin-top: 40px; }
+  .contact-fields { margin-top: 20px; gap: 20px; }
+  .contact-field label { font-size: 20px; line-height: 30px; }
+  .contact-field input, .contact-field textarea { height: 60px; padding: 14px; font-size: 16px; }
+  .contact-field textarea { height: 160px; }
+  .contact-send { height: 56px; font-size: 22px; line-height: 28px; margin-top: 24px; }
+  .contact-page .social-strip { margin-top: 50px; }
+}
